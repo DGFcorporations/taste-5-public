@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-5 MCP server — the fleet interface.
 
 Tools map 1:1 to the HTTP routes, including contrast-pair capture on

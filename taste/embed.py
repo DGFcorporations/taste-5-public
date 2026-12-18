@@ -1,3 +1,4 @@
+# Seat: pax
 """Embedding — C2 permutation: Qwen3-Embedding-0.6B via fastembed (ONNX,
 local). Better exemplar recall is the point: contrastive pairs are longer
 and noisier than directives, so the heavier model earns its keep here.

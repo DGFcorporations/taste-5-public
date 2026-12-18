@@ -1,3 +1,4 @@
+# Seat: pax
 """score — D4 permutation: rules gate → judge on borderline.
 
 Deterministic rules score every candidate (control mechanics). When the top

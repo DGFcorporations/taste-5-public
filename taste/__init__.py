@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-5 — exemplar-driven variant of the TASTE cohort.
 
 Permutation: A1 atomic schema · B1 cosine retrieval (exemplar-biased) ·

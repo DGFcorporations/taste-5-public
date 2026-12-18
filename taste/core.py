@@ -1,3 +1,4 @@
+# Seat: pax
 """core — the standards engine (taste-5: A1 atomic micro-layers, H3
 episode→pattern memory, B1 cosine retrieval biased toward exemplars).
 

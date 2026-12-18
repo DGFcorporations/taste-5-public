@@ -1,3 +1,4 @@
+# Seat: pax
 """Storage — G1 permutation: SQLite WAL, embeddings as packed f32 BLOBs.
 
 Control schema + the two tables this variant's axes need:

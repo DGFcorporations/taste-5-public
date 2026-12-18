@@ -1,3 +1,4 @@
+# Seat: pax
 """hone — F4 permutation: escalating best-of-N.
 
 N=1 first. If the single shot clears the threshold, done — most segments

@@ -1,3 +1,4 @@
+# Seat: pax
 """distill — H3 permutation: episode→pattern memory.
 
 A pass over hone_events turns "what keeps winning" and "what keeps failing"

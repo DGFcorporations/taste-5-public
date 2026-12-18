@@ -1,3 +1,4 @@
+# Seat: pax
 """inject — I3 permutation: packet compiler → contrastive exemplars.
 
 The control injects "never do X" blocks. This variant injects what lost vs

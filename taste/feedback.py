@@ -1,3 +1,4 @@
+# Seat: pax
 """feedback — the corpus builder, shared by api.py and mcp_server.py.
 
 Contract: a decision record never exists without rationale (NEVER rule 1 —
